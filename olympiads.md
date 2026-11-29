@@ -6,6 +6,8 @@ background: '/img/olympiads.jpg'
 permalink: /olympiads/
 ---
 
+**The links in this page no longer works, this is just archived now.**
+
 Since 2008, I have been invited to deliver talks to mathematical Olympiad aspirants at various places. I thought it would be a good idea to collect all the problem sheets from those talks at one place. Some of these sheets have been distributed in other websites as well and they have been well received. I do not claim much originality, almost all the problems in these sheets can be found elsewhere. I have made references in most of the places, for others where references are not found, I apologize for this lapse on my part.
 
 I delivered a talk in September 2008 at Kaliabor College on [Geometry](http://gonitsora.com/manjil/olympiads/kaliabor/On%20some%20simple%20Geometrical%20applications.pdf).
