@@ -16,7 +16,7 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 15. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026.
 
-14. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026.
+14. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026. ([pdf](/publ/papers/BanerjeeBringmannConjecture.pdf))
 
 13. *Congruences modulo powers of $2$ and $3$ for Lin's function PDO$_t(n)$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.28840))
 
