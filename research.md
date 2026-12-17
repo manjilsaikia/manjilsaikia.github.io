@@ -14,6 +14,10 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 ## Preprints
 
+17. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026.
+
+16. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026.
+
 15. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.38934))
 
 14. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026. ([pdf](/publ/papers/BanerjeeBringmannConjecture.pdf))
