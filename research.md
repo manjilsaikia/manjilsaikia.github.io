@@ -14,21 +14,19 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 ## Preprints
 
-18. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
+17. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
 
-17. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026.
+16. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026.
 
-16. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026.
+15. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026.
 
-15. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.38934))
+14. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.38934))
 
-14. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026. ([pdf](/publ/papers/BanerjeeBringmannConjecture.pdf))
+13. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026. ([pdf](/publ/papers/BanerjeeBringmannConjecture.pdf))
 
-13. *Congruences modulo powers of $2$ and $3$ for Lin's function PDO$_t(n)$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.28840))
+12. *Congruences modulo powers of $2$ and $3$ for Lin's function PDO$_t(n)$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.28840))
 
-12. *Internal congruences modulo powers of $2$ for restricted $5$-colored partitions into odd parts*, (with *[Hirakjyoti Das](https://sites.google.com/view/hirakjyotidas/home?authuser=0)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
-
-11. *A truncated theta-type series with triangular weights*, preprint, 2026. ([pdf](https://hexagonmath.org/pdf/2610.00469v1))
+11. *Internal congruences modulo powers of $2$ for restricted $5$-colored partitions into odd parts*, (with *[Hirakjyoti Das](https://sites.google.com/view/hirakjyotidas/home?authuser=0)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
 
 10. *Congruences modulo powers of $7$ for partitions with colored odd parts*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2610.35292))
 
@@ -170,6 +168,8 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 1. *Solution to Problem 1908 of Mathematics Magazine*, (with *Bishal Deb*), *The Mathematics Magazine*, December 2013, 86 (5), 384 — 385.
 
 ## Non Peer-Reviewed Papers
+
+11. *A truncated theta-type series with triangular weights*, preprint, 2026. ([pdf](https://hexagonmath.org/pdf/2610.00469v1))
 
 10. *Congruences and conjectures for regular bipartitions and bipartition tuples*, preprint, 2026. ([pdf](/publ/papers/Regular_Partitions.pdf))
 
