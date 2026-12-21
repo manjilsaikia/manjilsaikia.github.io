@@ -14,11 +14,11 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 ## Preprints
 
-17. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
+17. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30124))
 
-16. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026.
+16. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30858))
 
-15. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026. ([pdf](https://doi.org/10.48550/arXiv.2612.27900))
+15. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.27900))
 
 14. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.38934))
 
