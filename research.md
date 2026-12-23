@@ -14,6 +14,8 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 ## Preprints
 
+17. *An algorithmic approach to truncated theta-type series*, preprint, 2026. ([pdf](/publ/AlgoTruncatedTheta.pdf))
+
 16. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30124))
 
 15. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30858))
