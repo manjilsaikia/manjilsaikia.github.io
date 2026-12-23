@@ -14,33 +14,31 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 ## Preprints
 
-17. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30124))
+16. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30124))
 
-16. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30858))
+15. *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, (with *[Gitartha Kalita](https://orcid.org/0009-0004-6073-9584)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30858))
 
-15. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.27900))
+14. *Two-Parameter Restricted Overpartitions and their Arithmetic Properties*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.27900))
 
-14. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.38934))
+13. *Inequalities and Parity Biases involving Partitions with Parts Separated by Parity*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en), [Gitartha Kalita](https://orcid.org/0009-0004-6073-9584), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.38934))
 
-13. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026. ([pdf](/publ/papers/BanerjeeBringmannConjecture.pdf))
+12. *On some recent conjectures of Banerjee and Bringmann*, preprint, 2026. ([pdf](/publ/papers/BanerjeeBringmannConjecture.pdf))
 
-12. *Congruences modulo powers of $2$ and $3$ for Lin's function PDO$_t(n)$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.28840))
+11. *Congruences modulo powers of $2$ and $3$ for Lin's function PDO$_t(n)$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2611.28840))
 
-11. *Internal congruences modulo powers of $2$ for restricted $5$-colored partitions into odd parts*, (with *[Hirakjyoti Das](https://sites.google.com/view/hirakjyotidas/home?authuser=0)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
+10. *Internal congruences modulo powers of $2$ for restricted $5$-colored partitions into odd parts*, (with *[Hirakjyoti Das](https://sites.google.com/view/hirakjyotidas/home?authuser=0)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
 
-10. *Congruences modulo powers of $7$ for partitions with colored odd parts*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2610.35292))
+9. *Congruences modulo powers of $7$ for partitions with colored odd parts*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2610.35292))
 
-9. *Generalized Frobenius Partitions Modulo Powers of $2$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2609.11813))
+8. *Generalized Frobenius Partitions Modulo Powers of $2$*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2609.11813))
 
-8. *On the positivity of truncated pentagonal number series and some conjectures of Merca*, (with *[Abhishek Sarma](https://sites.google.com/view/abhishek-sarma/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2609.25739))
+7. *On the positivity of truncated pentagonal number series and some conjectures of Merca*, (with *[Abhishek Sarma](https://sites.google.com/view/abhishek-sarma/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2609.25739))
 
-7. *Internal congruences modulo powers of $2$ for $k$-colored overpartitions into odd parts*, (with *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)* and *[Dazhao Tang](https://scholar.google.com/citations?user=xbUGSxUAAAAJ&hl=en&oi=ao)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2609.11806))
+6. *Internal congruences modulo powers of $2$ for $k$-colored overpartitions into odd parts*, (with *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)* and *[Dazhao Tang](https://scholar.google.com/citations?user=xbUGSxUAAAAJ&hl=en&oi=ao)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2609.11806))
 
-6. *Dyck paths on colored lattices*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2607.07256))
+5. *Dyck paths on colored lattices*, preprint, 2026. ([pdf](https://arxiv.org/pdf/2607.07256))
 
-5. *Some Comments on Regular Overpartitions modulo $2^k$*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2607.07259))
-
-4. *Extending Recent Arithmetic Properties of Overcubic Partition Tuples*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2607.07270))
+4. *Some Comments on Regular Overpartitions modulo $2^k$*, (with *[Abdulaziz M. Alanazi](https://scholar.google.com/citations?user=NHGt6AEAAAAJ&hl=en)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2607.07259))
 
 3. *Hook Length Biases in $t$-Core Partitions*, (with *[Nayandeep Deka Baruah](https://www.tezu.ernet.in/dmaths/people/faculty-pages/ndb.html)*, *[Hirakjyoti Das](https://sites.google.com/view/hirakjyotidas/home?authuser=0), and [Pankaj Jyoti Mahanta](http://pankajjyoti.com/)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2603.10140))
 
@@ -50,6 +48,8 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 
 ## Peer Reviewed Papers
+
+49. *Extending Recent Arithmetic Properties of Overcubic Partition Tuples*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)*), *The Ramanujan Journal*, accepted, 2026. ([pdf](https://arxiv.org/pdf/2607.07270))
 
 48. *Symmetric Domino Tilings of Aztec Diamonds*, (with *[Pravakar Paul](https://ahduni.edu.in/academics/schools-centres/school-of-arts-and-sciences/faculty/pravakar-paul/)*), *Communications in Combinatorics and Optimization*, accepted, 2026. ([pdf](https://arxiv.org/pdf/2410.23324))
 
