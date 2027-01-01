@@ -16,7 +16,7 @@ My current work is focused on combinatorics (enumerative and algebraic), $q$-ser
 
 18. *An algorithmic approach to truncated theta-type series*, preprint, 2026. ([pdf](/publ/AlgoTruncatedTheta_revised.pdf))
 
-17. *On a conjecture of Liang on congruences for overpartitions modulo powers of $2$* (with *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026.
+17. *On a conjecture of Liang on congruences for overpartitions modulo powers of $2$* (with *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.50577))
 
 16. *Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions*, (with *[Saikat Maity](https://sites.google.com/view/saikat-maity/)* and *[Prabal Talukdar](https://orcid.org/0009-0006-3713-1348)*), preprint, 2026. ([pdf](https://arxiv.org/pdf/2612.30124))
 
